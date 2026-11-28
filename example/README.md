@@ -1,16 +1,27 @@
-# example
+# Colored Containers Showcase Example
 
-A new Flutter project.
+This example project demonstrates the capabilities of the `colored_containers` package in a Flutter application.
 
-## Getting Started
+## Features Demonstrated
 
-This project is a starting point for a Flutter application.
+1. **Palette Variations**: Showcase of `Material`, `Pastel`, `Neon`, `Warm`, and `Cool` color palettes.
+2. **Interactive Containers**: Tap-to-change color container displaying live hex values with auto-contrast text.
+3. **Gradient Containers**: Built-in designer gradient presets (`sunset`, `ocean`, etc.) alongside dynamic random gradients.
+4. **Glassmorphism (Frosted Glass)**: Real-time backdrop blur over vivid background patterns with translucent overlay.
+5. **Color Animations & Cycling**: Smooth animated transitions and continuous color cycling.
+6. **Auto-Contrast Text**: Text that automatically adjusts between white and dark tones to maintain readability.
 
-A few resources to get you started if this is your first Flutter project:
+## Running the Example
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Make sure Flutter is installed and run:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+cd example
+flutter run
+```
+
+Or run tests:
+
+```bash
+flutter test
+```
