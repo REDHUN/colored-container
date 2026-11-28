@@ -1,6 +1,6 @@
-# Colored Containers Showcase Example
+# Random Colored Containers Showcase Example
 
-This example project demonstrates the capabilities of the `colored_containers` package in a Flutter application.
+This example project demonstrates the capabilities of the `randomcolored_containers` package in a Flutter application.
 
 ## Features Demonstrated
 

@@ -1,5 +1,5 @@
-import 'package:colored_containers/colored_containers.dart';
 import 'package:flutter/material.dart';
+import 'package:randomcolored_containers/randomcolored_containers.dart';
 
 void main() {
   runApp(const ColoredContainersDemoApp());

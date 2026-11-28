@@ -1,6 +1,6 @@
-# Contributing to Colored Containers
+# Contributing to Random Colored Containers
 
-Thank you for your interest in contributing to `colored_containers`! We welcome bug reports, feature requests, and pull requests.
+Thank you for your interest in contributing to `randomcolored_containers`! We welcome bug reports, feature requests, and pull requests.
 
 ## Development Workflow
 

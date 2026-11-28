@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:colored_containers/colored_containers.dart';
+import 'package:randomcolored_containers/randomcolored_containers.dart';
 
 void main() {
   group('ColoredContainerUtils Tests', () {

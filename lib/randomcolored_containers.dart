@@ -1,4 +1,4 @@
-library colored_containers;
+library randomcolored_containers;
 
 export 'src/color_palette.dart';
 export 'src/auto_contrast_text.dart';

@@ -1,6 +1,6 @@
-# Colored Containers for Flutter
+# Random Colored Containers for Flutter
 
-[![pub package](https://img.shields.io/badge/pub-v0.1.0-blue.svg)](https://pub.dev/packages/colored_containers)
+[![pub package](https://img.shields.io/badge/pub-v0.1.0-blue.svg)](https://pub.dev/packages/randomcolored_containers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A versatile, beautiful Flutter package for stylized containers with random colors, curated palettes, gradients, frosted glass (glassmorphism), smooth color animations, and automatic contrast text.
@@ -21,17 +21,17 @@ A versatile, beautiful Flutter package for stylized containers with random color
 
 ## 📦 Installation
 
-Add `colored_containers` to your `pubspec.yaml`:
+Add `randomcolored_containers` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  colored_containers: ^0.1.0
+  randomcolored_containers: ^0.1.0
 ```
 
 Import it:
 
 ```dart
-import 'package:colored_containers/colored_containers.dart';
+import 'package:randomcolored_containers/randomcolored_containers.dart';
 ```
 
 ---
